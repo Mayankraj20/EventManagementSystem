@@ -1,0 +1,45 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventHub | Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="login-container">
+        <div class="login-left">
+            <h1>Welcome to EventHub!</h1>
+            <p>You are successfully registered.</p>
+            <h2 id="userName">Welcome User</h2>
+            <p id="userEmail"></p>
+            <button onclick="logout()">Logout</button>
+        </div>
+    </div>
+
+    <script>
+        const token = localStorage.getItem("token");
+        const user = JSON.parse(localStorage.getItem("user") || "null");
+
+        if (!token || !user) {
+            window.location.href = "index.html";
+        } else {
+            document.getElementById("userName").textContent =
+                "Welcome, " + (user.fullName || user.name || "User");
+
+            document.getElementById("userEmail").textContent =
+                user.email || "";
+        }
+
+        function logout() {
+            localStorage.removeItem("token");
+            localStorage.removeItem("user");
+            window.location.href = "index.html";
+        }
+    </script>
+
+</body>
+</html>
+```

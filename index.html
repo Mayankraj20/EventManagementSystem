@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventHub | Login</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="login-container">
+
+        <div class="login-left">
+            <div class="brand">
+                <span class="brand-icon">E</span>
+                <span>EventHub</span>
+            </div>
+
+            <div class="welcome-content">
+                <h1>Manage Events.<br>Connect People.</h1>
+                <p>
+                    One platform to organize events, manage registrations
+                    and create memorable experiences.
+                </p>
+            </div>
+
+            <div class="login-footer">
+                © 2026 EventHub. All rights reserved.
+            </div>
+        </div>
+
+        <div class="login-right">
+            <div class="login-form">
+                <h2>Welcome Back!</h2>
+                <p class="subtitle">Please login to your account</p>
+
+                <form id="loginForm">
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="Enter your email"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Enter your password"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-options">
+                        <label class="remember">
+                            <input type="checkbox" id="remember">
+                            Remember me
+                        </label>
+
+                        <a href="forgot-password.html" id="forgotPassword">
+                            Forgot password?
+                        </a>
+                    </div>
+
+                    <button type="submit" class="login-btn">
+                        Sign In
+                    </button>
+
+                    <p id="message"></p>
+                </form>
+
+                <div class="register-link">
+                    Don't have an account?
+                    <a href="register.html">Create Account</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+</html>
